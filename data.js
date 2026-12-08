@@ -39,8 +39,8 @@ window.BOOK = [
   { name: 'מרקים', icon: 'soup' },
   { name: 'בצקים', icon: 'bread' },
   { name: 'מתוקים', icon: 'cupcake' },
-  { name: 'משקאות', icon: 'glass' },
   { name: 'צירים ורטבים', icon: 'jar' },
+  { name: 'משקאות', icon: 'glass' },
 ];
 
 // טיפים: פתקים בתחתית מסך הבית, מתחת לכלים התלויים. [כותרת, טקסט]
