@@ -172,6 +172,7 @@
         ((window.TIPS || []).length ? '<section id="tips" class="tips"><div class="tips-t">tips</div><div class="notes">' +
           window.TIPS.map(function (t) { return '<div class="note"><b>' + esc(t[0]) + '</b>' + esc(t[1]) + '</div>'; }).join('') +
         '</div></section>' : '') +
+        '<a href="#" class="tour-again">איך משתמשים?</a>' +
       '</div>';
     renderToc();
 

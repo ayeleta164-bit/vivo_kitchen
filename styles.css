@@ -180,3 +180,17 @@ svg.ti { width: 12px; height: 12px; stroke-width: 1.5; flex: none; }
 .g-lab { flex: 0 0 78px; font: 700 21px/1.1 var(--hand); color: var(--accent); }
 .g-val { flex: 1; font-size: var(--fs); line-height: 1.5; }
 .g-val small { display: block; font-size: 14px; color: var(--soft); margin-top: 2px; }
+
+/* סיור מודרך */
+.tour-hole { position: fixed; z-index: 50; border-radius: 12px; box-shadow: 0 0 0 9999px rgba(30,40,52,.55); pointer-events: none; transition: all .25s ease; }
+.tour-hole.full { top: 50%; left: 50%; width: 0; height: 0; }
+.tour-box { position: fixed; z-index: 51; left: 16px; right: 16px; max-width: 420px; margin: 0 auto; background: var(--paper); border: 1.5px solid var(--ink); border-radius: 16px 6px 14px 6px / 6px 14px 6px 16px; padding: 16px 18px 12px; box-shadow: 0 8px 24px rgba(20,30,40,.25); }
+.tour-t { font: 700 28px/1.1 var(--hand); color: var(--ink); }
+.tour-x { margin-top: 6px; font-size: 16px; line-height: 1.55; color: var(--text); }
+.tour-foot { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+.tour-dots { flex: 1; display: flex; gap: 5px; }
+.tour-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); }
+.tour-dots i.on { background: var(--accent); }
+.tour-skip { font-size: 15px; color: var(--soft); padding: 6px 8px; }
+.tour-next { font: 600 16px/1 'Assistant', sans-serif; color: #fff; background: var(--accent); border-radius: 18px; padding: 9px 20px; }
+.tour-again { display: block; text-align: center; margin: 10px auto 30px; font-size: 14px; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
