@@ -1,3 +1,3 @@
 # Vivo's Kitchen
 
-ספר המתכונים של ויוו: https://ayeleta164-bit.github.io/vivo_kitchen/
+ספר המתכונים של ביבו: https://ayeleta164-bit.github.io/vivo_kitchen/
